@@ -1,7 +1,8 @@
-Notes Git 
+Notes Git
 
-* Repository 
-* Commit 
-* Branch 
+* Repository
+* Commit
+* Branch
 * PR
-* Tag/Release 
+* Tag/Release
+* toto patate
